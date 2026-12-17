@@ -413,6 +413,7 @@ video {
 /* Hero Section */
 .hero {
     min-height: 82vh;
+    padding-top: clamp(1.5rem, 4vh, 3rem);
     background: #000000;
     display: flex;
     align-items: center;
